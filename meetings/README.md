@@ -4,6 +4,7 @@ Links to the meeting minutes are below:
 
 # 2026
 
+* [December 17th](https://w3c.github.io/web-performance/meetings/2026/2026-12-17/index.html)
 * [November 5th](https://w3c.github.io/web-performance/meetings/2026/2026-11-05/index.html)
 * [TPAC meeting minutes](https://w3c.github.io/web-performance/meetings/2026/2026-10-TPAC/index.html)
 * [September 24th](https://w3c.github.io/web-performance/meetings/2026/2026-09-24/index.html)
